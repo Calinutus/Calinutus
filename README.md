@@ -1,4 +1,4 @@
-# Hey there! 👋
+# Hey there!
 
 I'm a software engineering student building and shipping whatever I can imagine.
 
