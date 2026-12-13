@@ -1,4 +1,4 @@
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=Calinutus)
+Computer Science student building full-stack web applications, AI-powered tools, and systems software in TypeScript, Python, Java, and C++.
 
 ### Featured Projects
 - **[AI-Travel-Planner](https://github.com/Calinutus/AI-Travel-Planner)** — Generates and edits multi-stop travel itineraries using the Gemini API, drag-and-drop stop reordering, and per-leg transport updates (`Next.js`, `TypeScript`).
